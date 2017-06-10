@@ -24,8 +24,9 @@ Librerias utilizadas y versiones:
 
 Los modulos AngularJS creados como parte del core de la app son: 
 
-* app-auth: Autenticación y gestión de acceso de usuarios a la aplicación
-* app-ui: Gestor de todo lo relacionado con la interfaz gráfica
+* app-auth: Módulo de autenticación y gestión de acceso de usuarios a la aplicación
+* app-ui: Módulo donde se agrupa todo lo relacionado con la manipulación con la interfaz gráfica
+* app-history: Módulo personalizado para gestionar el historial de navegación de la app
 
 Los modulos AngularJS de terceros que se han utilizados son: 
 

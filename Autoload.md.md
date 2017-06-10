@@ -12,15 +12,11 @@ La magia de este JS se hace de manera muy sencilla declarando a nivel global una
 
 Y la manera de cargar cada ruta es mediante la instrucción append de JQuery, que en función de si es un css que entonces se añade el código:
 
-`
-<link rel="stylesheet" type="text/css" href="' + value + '">
-`
+`<link rel="stylesheet" type="text/css" href="' + value + '">`
 
 O si es js añade el código: 
 
-`
-<script type="text/javascript" src="' + value + '"></script>
-`
+`<script type="text/javascript" src="' + value + '"></script>`
 
 Entonces una vez que el documento esta ready llamamos a esta función primero cargando todas las librerias de terceros y cuando termina en el callback cargamos la libreria propia de angular y las librias angular de terceros y cuando esto termina en el callback lo siguiente que cargamos son los js propios de la aplicación y cuando esto terminar por último en el callback lo que hacemos es lanzar la aplicación mediante el bootstraping de angularjs.
 
@@ -30,6 +26,4 @@ Esto tiene la ventaja que en los modulos que hagamos a medida para la aplicació
 
 Y por último lo único que hacemos es invocar el inicio de la librería angular mediante su función de bootstraping.
 
-`
-angular.bootstrap(document, ['app']);
-`
+`angular.bootstrap(document, ['app']);`

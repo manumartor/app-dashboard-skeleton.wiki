@@ -9,3 +9,5 @@ Servicios:
 - isLogged: comprueba si hay datos de usuario guardados
 - setCredentials: si el login es ok genera un token the Authentication Base lo añade a las headers html, a las cookies y lo guarda en una variable interna de angular
 - clearCredentials: cuando se invoca borra los headers, cookies y variable de autenticación
+
+Además de comprobar que sigue existiendo las variables cada vez que se cambia de página también se comprueba si existen cookies cada vez que se inicia o reinicia la aplicación para que si existen dar el usuario como logeado y añadir la variable interna de angular y el header de Auth Base a las cabeceras http

@@ -1,6 +1,6 @@
 # app-dashboard-skeleton Development Wiki #
 
-Plantilla base y abierta a todo el mundo para tomar como base y partida de una aplicación JQuery+Bootstrap+AngularJS completamente cross devices and cross browsers de estilo dashboard principal y gatgets o mini aplicaciones corriendo dentro de ella en forma de modulos complementarios.
+app-dashboard-skeleton pretende ser una plantilla base y abierta a todo el mundo para tomar como base y partida de una aplicación JQuery+Bootstrap+AngularJS completamente cross devices and cross browsers de estilo dashboard principal y gatgets o mini aplicaciones corriendo dentro de ella en forma de modulos complementarios.
 
 La característica principal de esta aplicación es que es full cross devices and browsers: lo que quiere decir que implementa todos los mecanismos y herramientas necesarias para publicarla tanto como una aplicación para cualquier dispositivo móvil del mercado: Android, iOS, WinMobile..., como para ser publicada en un servidor web y consumida desde cualquier navegador web del mercado: Chrome, FF, Safari, IE... (Y en un futuro se implementaran los mecanismos necesarios para que también pueda ser publicada como un aplicación de escritorio: Win, Mac y Linux)
 
@@ -10,8 +10,9 @@ Las características principales que tiene esta aplicación son:
 
 * Full Cross devices and browsers
 * Control completo y seguro del acceso de usuarios a la aplicación
-* Sistema de registro de usuarios con las principales redes sociales
+* Sistema de registro de usuarios incluso con las principales redes sociales
 * Registro y traza de uso de la aplicación por parte de los usuarios mediante sistema de logs almacenados en el dispositivo que este corriendo
+* Completamente configurable desde un simple fichero
 
 Librerias utilizadas y versiones: 
 
@@ -33,6 +34,13 @@ Los modulos AngularJS de terceros que se han utilizados son:
 Para minimizar el tiempo que tarda la aplicación en mostrarle algo mínimamente al usuario para que este sepa que esta viva y cargando se ha implementa un sistema de autocarga, con un sistema de autocarga nos referimos a un sistema en el que se minimiza al máximo todo el código html de la página index.html para que cargue super rápido, y lo antes posible mostrarle al usuario un mensaje de "Cargando..." y a partir de ahí todo el resto de los js y css tanto de las librerias externas como internas necesarias por la aplicación se van cargando desde un primer JS, que mediante JQuery los inyecta en el document.body, y una vez todo cargado es cuando se invoca mediante la función bootstrap el inicio de AngularJS y empieza toda la magia.
 
 Por tanto la finalidad de este proyecto es tener una base de la que partir cuando se quiera desarrollar una app híbrida y totalmente compatible con todos los dispositivos y soportes. De manera que solo reste desarrollar los módulos necesarios para explotar el negocio que se desee en ese momento. Cabe destacar que en todo momento estamos hablando de la parte que hay del lado del cliente, por tanto este proyecto siempre necesitará de unos web services que lo comuniquen con la parte del lado servidor, para ello ver otro de los proyectos que estoy desarrollando donde se crea una plantilla para crear un servio REST API en PHP [phprestapi-skeleton](https://github.com/manumartor/phprestapi-skeleton)
+
+## Indice de esta Wiki ##
+
+* [autolad.js](Autoad.md)
+* [Fichero de configuración](Fichero_config.md)
+* [Control de acceso de usuarios](Usuarios_Autenticacion.md)
+* [Registro de usuarios](Usuarios_Registro.md)
 
 ## Issues ##
 

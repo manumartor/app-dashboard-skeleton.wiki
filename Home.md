@@ -1,6 +1,6 @@
 # app-dashboard-skeleton Development Wiki #
 
-app-dashboard-skeleton pretende ser una plantilla base y abierta a todo el mundo para tomar como base y partida de una aplicación JQuery+Bootstrap+AngularJS completamente cross devices and cross browsers de estilo dashboard principal y gatgets o mini aplicaciones corriendo dentro de ella en forma de modulos complementarios.
+app-dashboard-skeleton pretende ser una plantilla base y abierta a todo el mundo para tomar como base y partida de una aplicación JQuery+Bootstrap+AngularJS completamente cross devices and cross browsers de estilo dashboard principal y gatgets o mini aplicaciones corriendo dentro de ella en forma de modulos complementarios. Para más información [seguir leyendo aquí.](Introduccion.md)
 
 ## Indice de esta Wiki ##
 

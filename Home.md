@@ -29,6 +29,7 @@ app-dashboard-skeleton pretende ser una plantilla base y abierta a todo el mundo
 * [Dispositivos y navegadores validados](QA_Done.md)
 * [Accesibilidad de la app](Accesibilidad.md)
 * [CHANGELOG](https://github.com/manumartor/app-dashboard-skeleton.git/CHANGELOG)
+* [Links Interes](Links_Interes.md)
 
 ## Issues ##
 

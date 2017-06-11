@@ -6,10 +6,11 @@ app-dashboard-skeleton pretende ser una plantilla base y abierta a todo el mundo
 
 * [Introducción](Introduccion.md)
 * [autoload.js](Autoload.md)
-* [Fichero de configuración](Fichero_config.md)
-* [Control de acceso de usuarios](Usuarios_Autenticacion.md)
+* [app: Módulo de la App](La_APP.md)
+* [app-config: Fichero de configuración](Fichero_config.md)
+* [app-auth: Control de acceso de usuarios](Usuarios_Autenticacion.md)
 * [Registro de usuarios](Usuarios_Registro.md)
-* [Modulo History](Modulo_History.md)
+* [app-history: Modulo History](Modulo_History.md)
 
 ## Issues ##
 

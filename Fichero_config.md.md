@@ -1,4 +1,4 @@
-# app-config Fichero de configuració #
+# app-config Fichero de configuración #
 
 Hay una serie de parámetros genéricos de la aplicación que como desarrolladores podemos personalizar modificando el fichero config.json
 

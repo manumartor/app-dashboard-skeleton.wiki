@@ -27,6 +27,11 @@ Los modulos AngularJS creados como parte del core de la app son:
 * app-auth: Módulo de autenticación y gestión de acceso de usuarios a la aplicación
 * app-ui: Módulo donde se agrupa todo lo relacionado con la manipulación con la interfaz gráfica
 * app-history: Módulo personalizado para gestionar el historial de navegación de la app
+* app-config: Módulo para acceder y actualizar variables de configuración
+* app-cron: Módulo para gestionar todos aquellos procesos que se ejecuten de forma repetitiva
+* app-log: Módulo para guardar en fichero todos los mensajes que se muestran en el console.log
+* app-fs: Módulo para el acceso al sistema de ficheros
+* app-db: Módulo para el acceso al motor de almacenamiento de datos (LocalStorage, sqlite3, mysql...)
 
 Los modulos AngularJS de terceros que se han utilizados son: 
 

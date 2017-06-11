@@ -14,7 +14,6 @@ Las variables que se pueden configurar desde el fichero son:
     "app_ws": "http://maiocloud.martor.es/appapi/v1/",
     "debug": 1,
     "fs_maxSize": "2G",
-    "logger_toFile": 1,
     "uiAnimation_enable": 1,
     "cache_enable": 1,
     "tempCache_enable": 1,
@@ -45,8 +44,10 @@ Hay una serie de variables que son opcionales porque a nivel de aplicación ya t
 
 `
   {
-      "history_enable": 1,
-      "uiMask_enable": 1
+    "logger_toConsoleEnable": 1,
+    "logger_toFileEnable": 1,
+    "history_enable": 1,
+    "uiMask_enable": 1
   }
 `
 

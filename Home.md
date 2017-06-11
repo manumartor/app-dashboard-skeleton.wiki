@@ -11,6 +11,14 @@ app-dashboard-skeleton pretende ser una plantilla base y abierta a todo el mundo
 * [app-auth: Control de acceso de usuarios](Usuarios_Autenticacion.md)
 * [Registro de usuarios](Usuarios_Registro.md)
 * [app-history: Modulo History](Modulo_History.md)
+* [app-ui: User Interface](User_Interface.md)
+* [Gestión de errores](Errors.md)
+* [Control de ancho de banda](Bandwidth.md)
+* [Generar la Documentación](Documentation_Generation.md)
+* [Publicación para dispositivos moviles](MobileApp_Compilation.md)
+* [Publicación para alojar en servidor web](webApp_Compilation.md)
+* [Pruebas unitarias](Test_Unit.md)
+* [Pruebas e2e](Test_e2e.md)
 
 ## Issues ##
 

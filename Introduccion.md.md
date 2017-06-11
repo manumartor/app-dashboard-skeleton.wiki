@@ -35,6 +35,8 @@ Los modulos AngularJS creados como parte del core de la app son:
 * app-bandwidth: Módulo para todos los controles y gestiones con el ancho de banda con el que se conecta la aplicación
 * app-error: Módulo para gestionar todos los errores que se produzcan en la aplicación
 * app-profile: Módulo para visualizar y gestionar todo lo relativa al perfil del usuario
+* app-net: Módulo para controlar la conectividad
+* app-lang: Módulo para controlar todo lo relacionado con las traducciones de textos
 
 Los modulos AngularJS de terceros que se han utilizados son: 
 

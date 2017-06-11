@@ -5,12 +5,13 @@ app-dashboard-skeleton pretende ser una plantilla base y abierta a todo el mundo
 ## Indice de esta Wiki ##
 
 * [Introducción](Introduccion.md)
+* [Montar entorno de desarrollo](Entorno_Desarrollo.md)
 * [autoload.js](Autoload.md)
 * [app: Módulo de la App](La_APP.md)
 * [app-config: Fichero de configuración](Fichero_config.md)
 * [app-auth: Control de acceso de usuarios](Usuarios_Autenticacion.md)
 * [Registro de usuarios](Usuarios_Registro.md)
-* [app-profile: Visualización y gestión del perfil de usuario]
+* [app-profile: Visualización y gestión del perfil de usuario](Profile.md)
 * [app-history: Modulo History](Modulo_History.md)
 * [app-ui: User Interface](UI.md)
 * [Animaciones en la aplicación](UI_Animations)
@@ -18,11 +19,16 @@ app-dashboard-skeleton pretende ser una plantilla base y abierta a todo el mundo
 * [app-fs: Acceso al sistema de ficheros](FS.md)
 * [app-db: Acceso al motor de almacenamientos de datos](DB.md)
 * [app-bandwidth: Control de ancho de banda](Bandwidth.md)
+* [Theme Responsive](Theme_Responsive.md)
+* [Como construir un módulo para la funcionalidad de negocio](BusinnesModules_HowTo.md)
 * [Generar la Documentación](Documentation_Generation.md)
 * [Publicación para dispositivos moviles](MobileApp_Compilation.md)
 * [Publicación para alojar en servidor web](webApp_Compilation.md)
 * [Pruebas unitarias](Test_Unit.md)
 * [Pruebas e2e](Test_e2e.md)
+* [Dispositivos y navegadores validados](QA_Done.md)
+* [Accesibilidad de la app](Accesibilidad.md)
+* [CHANGELOG](https://github.com/manumartor/app-dashboard-skeleton.git/CHANGELOG)
 
 ## Issues ##
 

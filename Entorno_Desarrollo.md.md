@@ -5,12 +5,19 @@ Para facilitar el montaje del entorno de desarrollo se utiliza la tecnología Va
 ## Versiones utilizadas:
 - Vagrant v.
 - Ubuntu v.16.04 x64
-- NodeJS v.
 - Apache v.2.4
+- PHP v.7.0
+- Composer v.
 - MySQL v.5.7
+- NodeJS v.
+- Bower v.
+- Gulp v.
 - Phonegap v.
-- Jasmine v.
+- karma v.
 - Protractor v.
+- Jmeter v.
+- Chorimiun
+- Firefox
 - SublimeText2
 
 ## Descripción de la máquina virtual
@@ -28,8 +35,7 @@ $ cd app-dashboard-skeleton`
 
 `$ vagrant up`
 
-3. Abrir el navegador y acceder a la url: http://app-dash.maio.test
+3. Abrir el navegador y acceder a la url: http://app-desktop.maio.test
 
 4. Editar el código de la carpeta $public y actualizar el navegador
-
 

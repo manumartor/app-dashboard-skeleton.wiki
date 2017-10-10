@@ -30,15 +30,19 @@ Para facilitar el montaje del entorno de desarrollo se utiliza la tecnología Va
 ## Como se monta el entorno
 1. Clonar el repositorio git: https://github.com/manumartor/app-dashboard-skeleton.git
 
-`$ git clone https://github.com/manumartor/app-dashboard-skeleton.git
+`
+$ git clone https://github.com/manumartor/app-dashboard-skeleton.git
 
-$ cd app-dashboard-skeleton`
+$ cd app-dashboard-skeleton
+`
 
 2. Arrancar la máquina virtual y el dns
 
-`$ vagrant up
+`
+$ vagrant up
 
-$ vagrant dns --install`
+$ vagrant dns --install
+`
 
 3. Abrir el navegador y acceder a la url: http://app-desktop.maio.test
 

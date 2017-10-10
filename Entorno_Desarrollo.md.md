@@ -3,21 +3,23 @@
 Para facilitar el montaje del entorno de desarrollo se utiliza la tecnología Vagrant. Con la cual con unos simple comandos por consola se monta una maquina virtual preparada y lista para servir la aplicación en un entorno de desarrollo y listo para editar el código y ver los resultados.
 
 ## Versiones utilizadas:
-- Vagrant v.
+- Vagrant v.1.9.7
 - Ubuntu v.16.04 x64
 - Apache v.2.4
 - PHP v.7.0
-- Composer v.
+- Composer
 - MySQL v.5.7
-- NodeJS v.
-- Bower v.
-- Gulp v.
+- NodeJS v.6.11.2
+- Bower v.1.8.0
+- Gulp v.3.9.1
 - Phonegap v.
-- karma v.
-- Protractor v.
+- AndroidSDK v.24.2
+- karma v.1.7.0
+- Protractor v.5.1.2
+- Java v.
 - Jmeter v.
-- Chorimiun
-- Firefox
+- Chromium v.61.0.3163.100
+- Firefox v.56.0
 - SublimeText2
 
 ## Descripción de la máquina virtual

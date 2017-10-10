@@ -31,11 +31,11 @@ Para facilitar el montaje del entorno de desarrollo se utiliza la tecnología Va
 `$ git clone https://github.com/manumartor/app-dashboard-skeleton.git
 $ cd app-dashboard-skeleton`
 
-2. Arrancar la máquina virtual
+2. Arrancar la máquina virtual y el dns
 
-`$ vagrant up`
+`$ vagrant up
+$ vagrant dns --install`
 
 3. Abrir el navegador y acceder a la url: http://app-desktop.maio.test
 
 4. Editar el código de la carpeta $public y actualizar el navegador
-

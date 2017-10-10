@@ -19,15 +19,17 @@ Para facilitar el montaje del entorno de desarrollo se utiliza la tecnología Va
 - HDD: 30Gb
 
 ## Como se monta el entorno
-- 1. Clonar el repositorio git: https://github.com/manumartor/app-dashboard-skeleton.git
+1. Clonar el repositorio git: https://github.com/manumartor/app-dashboard-skeleton.git
+
 `$ git clone https://github.com/manumartor/app-dashboard-skeleton.git
 $ cd app-dashboard-skeleton`
 
-- 2. Arrancar la máquina virtual
+2. Arrancar la máquina virtual
+
 `$ vagrant up`
 
-- 3. Abrir el navegador y acceder a la url: http://app-dash.maio.test
+3. Abrir el navegador y acceder a la url: http://app-dash.maio.test
 
-- 4. Editar el código de la carpeta $public y actualizar el navegador
+4. Editar el código de la carpeta $public y actualizar el navegador
 
 

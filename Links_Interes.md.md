@@ -8,3 +8,4 @@
 ## Ejemplo de aplicaciones AngularJS ##
 
 * [Moodle Mobile 2](https://github.com/moodlehq/moodlemobile2/tree/master/www)
+* [Frameworks aplicaciones web/mobile modernas](http://www.jlmonteagudo.com/2014/06/desarrollo-de-aplicaciones-web-modernas-mean-angularjs/)
